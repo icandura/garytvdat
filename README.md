@@ -25,7 +25,7 @@ dip(ext:"gtvip.dat:ciptv")->CIPTV
 ```
 
 ## 数据源版本
-- Gary源最新更新：<!-- GARY_DATE -->2026-12-06 04:13:03<!-- GARY_DATE -->
+- Gary源最新更新：<!-- GARY_DATE -->2026-12-07 04:06:05<!-- GARY_DATE -->
 - Cathy源最新更新：<!-- CATHY_DATE -->2026-12-04 04:28:57<!-- CATHY_DATE -->
 
 ## 生成文件
