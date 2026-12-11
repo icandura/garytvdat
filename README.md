@@ -25,8 +25,8 @@ dip(ext:"gtvip.dat:ciptv")->CIPTV
 ```
 
 ## 数据源版本
-- Gary源最新更新：<!-- GARY_DATE -->2026-12-10 01:09:33<!-- GARY_DATE -->
-- Cathy源最新更新：<!-- CATHY_DATE -->2026-12-09 07:05:52<!-- CATHY_DATE -->
+- Gary源最新更新：<!-- GARY_DATE -->2026-12-11 01:01:42<!-- GARY_DATE -->
+- Cathy源最新更新：<!-- CATHY_DATE -->2026-12-11 01:32:12<!-- CATHY_DATE -->
 
 ## 生成文件
 - `gtvsite.dat`：包含分类 `giptv`（Gary）、`ciptv`（Cathy）
